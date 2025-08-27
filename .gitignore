@@ -1,0 +1,40 @@
+# Node.js dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# Environment variables
+.env
+
+# Build outputs
+dist/
+build/
+
+# Logs
+logs
+*.log
+log-*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Coverage / test output
+coverage/
+*.lcov
+
+# Editor specific
+.vscode/
+.idea/
+*.swp
+
+# Frontend specific
+frontend/node_modules/
+frontend/.env
+frontend/build/
+
+# Backend specific
+backend/node_modules/
+backend/.env
